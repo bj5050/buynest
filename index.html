@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BuyNest helps you discover products and deals from retailers.">
+  <title>BuyNest — Find Better. Buy Smarter.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="disclosure">BuyNest may earn a commission when you shop through qualifying links. <a href="affiliate-disclosure.html">Learn more</a></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="BuyNest home"><span class="brand-mark">B</span> BuyNest</a>
+    <form id="search-form" class="search" role="search">
+      <input id="search-input" type="search" placeholder="Search products…" aria-label="Search products">
+      <button type="submit">Search</button>
+    </form>
+    <a class="header-link" href="#deals">Deals</a>
+  </header>
+  <nav class="category-nav" aria-label="Product categories">
+    <button class="category active" data-category="All">All</button>
+    <button class="category" data-category="Electronics">Electronics</button>
+    <button class="category" data-category="Home">Home</button>
+    <button class="category" data-category="Fashion">Fashion</button>
+    <button class="category" data-category="Beauty">Beauty</button>
+    <button class="category" data-category="Sports">Sports</button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A little help finding a lot</p>
+        <h1>Find Better.<br><span>Buy Smarter.</span></h1>
+        <p>Explore useful finds, compare listed offers, and shop directly with retailers.</p>
+        <a class="button primary" href="#products">Explore products <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="bag">B</div><div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="How BuyNest works">
+      <div><span>⌕</span><strong>Discover</strong><small>Browse curated finds</small></div>
+      <div><span>↗</span><strong>Compare</strong><small>Review listed details</small></div>
+      <div><span>♡</span><strong>Shop with retailers</strong><small>Checkout on their site</small></div>
+    </section>
+
+    <section id="deals" class="section-heading">
+      <div><p class="eyebrow">Handpicked for you</p><h2>Popular finds</h2></div>
+      <p class="muted">Sample products — replace these with your approved affiliate offers.</p>
+    </section>
+
+    <section id="products" class="product-grid" aria-live="polite"></section>
+    <p id="empty-state" class="empty-state" hidden>No products match that search. Try another keyword or category.</p>
+
+    <section class="callout">
+      <div><p class="eyebrow">The BuyNest promise</p><h2>Helpful discovery.<br>Clear shopping links.</h2></div>
+      <p>We help you find products. When you choose “View deal,” you’ll continue to the retailer’s website for current availability, final pricing, shipping, and checkout.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="index.html"><span class="brand-mark">B</span> BuyNest</a>
+    <p>Find your next favorite.</p>
+    <div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></div>
+    <small>© <span id="year"></span> BuyNest. Product details and prices may change; confirm them with the retailer.</small>
+  </footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
