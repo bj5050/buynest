@@ -19,3 +19,11 @@ main>h2+p{max-width:850px;line-height:1.8;color:#4f5d6e}
 .guide-grid .product-info h3{min-height:0}
 .guide-grid .product-info p{line-height:1.6}
 @media(max-width:560px){.guide-intro{font-size:16px}main>h1{font-size:34px}}
+
+.catalog-note{margin:22px 0 32px;padding:17px 20px;border-left:4px solid var(--orange);background:var(--cream);color:#4f5d6e;line-height:1.7;border-radius:0 12px 12px 0}
+.catalog-grid{margin:18px 0 42px}
+.catalog-grid .product-info{padding:18px}
+.catalog-grid .product-info h3{min-height:0}
+.catalog-grid .product-info p{min-height:88px;line-height:1.65}
+.catalog-grid .product-art{height:145px}
+@media(max-width:560px){.catalog-grid .product-info p{min-height:0}}
